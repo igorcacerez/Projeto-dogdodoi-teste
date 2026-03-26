@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+.header {
+    background-color: #EBF8FD;
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 20px;
+    background-image: url(../img/logo.png);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.avaliacao {
+    color: white;
+    background-color: rgb(125, 61, 255);
+    border-radius: 15px;
+    padding-top: 1px;
+    padding-bottom: 2px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.banner {
+    background-color: #e1e5f7;
+    text-align: center;
+    padding-top: 50px;
+    height: 400px;
+    background-image: url('../img/banner.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: rgb(168, 0, 109);
+}
+
+.texto-banner {
+    margin-top: 10px;
+    margin-bottom: 26px;
+}
+
+h3 {
+    color: rgb(168, 0, 109);
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+    
+.beneficios {
+    background-color: #e1e5f7;
+    text-align: center;
+    height: 600px;
+}
+
+h5 {
+    color: rgb(168, 0, 109);
+}
+
+h4 {
+    color: black;
+    text-align: center;
+}
+
+h6 {
+    color: black;
+    text-align: center;
+}
+
+.marcar-avaliacao {
+    text-align: center;
+    background-image: url(../img/cachorro.png);
+    background-repeat: no-repeat;
+    height: 350px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+.botao-enviar {
+    background-color: rgb(125, 61, 255);
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    color: white;
+}
+
+input {
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 10px;
+}
+
+.footer {
+    background-color: #e1e5f7;
+    text-align: center;
+}
